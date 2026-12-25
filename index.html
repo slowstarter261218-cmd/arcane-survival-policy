@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="SlowStarter Studio · 아케인 서바이벌 공식 정책 안내 — 개인정보처리방침, 확률형 아이템 확률 공시, 문의처">
+<meta name="theme-color" content="#0B0E17">
+<title>아케인 서바이벌 — SlowStarter Studio 정책 안내</title>
+<style>
+  :root {
+    --bg: #0B0E17;
+    --card: #131826;
+    --card2: #0F1420;
+    --border: rgba(167, 139, 250, 0.28);
+    --text: #E8ECF5;
+    --muted: #A0ACC2;
+    --gold: #FBBF24;
+    --violet: #C4B5FD;
+    --cyan: #7DD3FC;
+    --pink: #F472B6;
+    --lilac: #A78BFA;
+  }
+  * { box-sizing: border-box; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--text);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+    line-height: 1.7;
+    font-size: 16px;
+    word-break: keep-all;
+  }
+  body {
+    background-image:
+      radial-gradient(900px 500px at 15% -10%, rgba(124, 58, 237, 0.28), transparent 60%),
+      radial-gradient(700px 420px at 100% 0%, rgba(167, 139, 250, 0.16), transparent 60%);
+    background-repeat: no-repeat;
+    min-height: 100vh;
+  }
+  .wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 18px 16px calc(40px + env(safe-area-inset-bottom));
+  }
+  .hero {
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.34), rgba(251, 191, 36, 0.16));
+    border: 1px solid rgba(196, 181, 253, 0.42);
+    border-radius: 20px;
+    padding: 22px 18px;
+    margin-bottom: 16px;
+  }
+  .hero .badge {
+    display: inline-block;
+    font-size: 12px; font-weight: 800; letter-spacing: .04em;
+    color: var(--gold);
+    background: rgba(251, 191, 36, 0.14);
+    border: 1px solid rgba(251, 191, 36, 0.4);
+    border-radius: 999px;
+    padding: 3px 10px;
+    margin-bottom: 10px;
+  }
+  .hero h1 { margin: 0 0 4px; font-size: 24px; line-height: 1.3; color: #FFFFFF; }
+  .hero .studio { margin: 0 0 6px; font-size: 15px; font-weight: 800; color: var(--violet); letter-spacing: .02em; }
+  .hero .sub { margin: 0; font-size: 14px; color: #D7DEEE; }
+  .hero .meta { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .hero .meta span {
+    font-size: 13px; font-weight: 700;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
+    padding: 5px 10px;
+  }
+
+  .links { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 14px; }
+  a.doc-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px 16px;
+    transition: border-color .15s ease, transform .15s ease, background-color .15s ease;
+  }
+  a.doc-card:hover { border-color: rgba(196, 181, 253, 0.8); background: #161C2E; transform: translateY(-1px); }
+  a.doc-card:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  a.doc-card .icon {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 42px; height: 42px; border-radius: 13px;
+    background: rgba(167, 139, 250, 0.20);
+    border: 1px solid rgba(167, 139, 250, 0.45);
+    font-size: 21px; margin-bottom: 10px;
+  }
+  a.doc-card h2 { margin: 0 0 4px; font-size: 18px; line-height: 1.4; color: var(--gold); }
+  a.doc-card p { margin: 0 0 10px; font-size: 14.5px; color: var(--text); }
+  a.doc-card .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  a.doc-card .chips span {
+    font-size: 12.5px; font-weight: 700; color: var(--violet);
+    background: rgba(167, 139, 250, 0.12);
+    border: 1px solid rgba(167, 139, 250, 0.32);
+    border-radius: 999px; padding: 2px 9px;
+  }
+  a.doc-card .go { display: inline-block; font-size: 14.5px; font-weight: 800; color: var(--cyan); }
+  a.doc-card:hover .go { color: var(--gold); }
+
+  section.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px 16px;
+    margin-bottom: 14px;
+  }
+  section.card h2 { margin: 0 0 10px; font-size: 17px; color: var(--gold); line-height: 1.4; }
+  section.card p { margin: 8px 0; font-size: 14.5px; }
+
+  .facts { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; }
+  .facts .row {
+    background: var(--card2);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 10px 12px;
+  }
+  .facts dt { font-size: 12.5px; font-weight: 800; color: var(--pink); letter-spacing: .02em; margin: 0 0 2px; }
+  .facts dd { font-size: 14px; color: var(--text); margin: 0; }
+
+  .contact-box {
+    background: linear-gradient(135deg, rgba(251, 191, 36, 0.14), rgba(167, 139, 250, 0.14));
+    border: 1px solid rgba(251, 191, 36, 0.45);
+    border-radius: 14px;
+    padding: 14px;
+    margin-top: 8px;
+    text-align: center;
+  }
+  .contact-box .small { font-size: 13px; color: var(--muted); }
+  .contact-box a.mail {
+    display: inline-block;
+    font-size: 17px; font-weight: 800; color: var(--gold);
+    text-decoration: none;
+    padding: 6px 8px;
+    word-break: break-all;
+  }
+  .contact-box a.mail:hover { text-decoration: underline; }
+
+  footer {
+    margin-top: 18px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  footer a { color: var(--cyan); }
+
+  @media (min-width: 640px) {
+    .wrap { padding: 32px 24px 56px; }
+    .hero { padding: 28px 26px; }
+    .hero h1 { font-size: 30px; }
+    .links { grid-template-columns: 1fr 1fr; }
+    section.card { padding: 22px 24px; }
+    .facts { grid-template-columns: 1fr 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    a.doc-card { transition: none; }
+    a.doc-card:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge">OFFICIAL POLICY HUB</span>
+    <h1>아케인 서바이벌</h1>
+    <p class="studio">SlowStarter Studio</p>
+    <p class="sub">모바일 게임 「아케인 서바이벌」의 정책 문서와 고객 문의를 안내하는 공식 페이지입니다.</p>
+    <div class="meta">
+      <span>🎮 앱 버전 v1.16</span>
+      <span>🇰🇷 한국어</span>
+      <span>📅 최종 업데이트 2026년 12월 25일</span>
+    </div>
+  </header>
+
+  <nav class="links" aria-label="정책 문서 바로가기">
+    <a class="doc-card" href="privacy-policy.html">
+      <span class="icon" aria-hidden="true">🔐</span>
+      <h2>개인정보처리방침</h2>
+      <p>게임 진행 데이터의 기기 내 저장 방식, Google AdMob 광고, Google Play 결제에서 처리되는 정보를 안내합니다.</p>
+      <div class="chips">
+        <span>시행일 2026-12-24</span>
+        <span>최초 시행 2026-12-19</span>
+      </div>
+      <span class="go">개인정보처리방침 보기 →</span>
+    </a>
+
+    <a class="doc-card" href="probability-disclosure.html">
+      <span class="icon" aria-hidden="true">🎰</span>
+      <h2>확률형 아이템 확률 공시</h2>
+      <p>유물 뽑기의 종류·이용 가격·공급 확률과 합성 규칙, 확률 요소가 없는 유료 상품을 안내합니다.</p>
+      <div class="chips">
+        <span>유물 5종 각 20.00%</span>
+        <span>합계 100.00%</span>
+        <span>대상 버전 v1.16</span>
+      </div>
+      <span class="go">확률 공시 보기 →</span>
+    </a>
+  </nav>
+
+  <section class="card" aria-labelledby="facts-title">
+    <h2 id="facts-title">게임 정보</h2>
+    <dl class="facts">
+      <div class="row"><dt>게임 이름</dt><dd>아케인 서바이벌</dd></div>
+      <div class="row"><dt>개발자</dt><dd>SlowStarter Studio</dd></div>
+      <div class="row"><dt>장르</dt><dd>로그라이트 생존 액션 (싱글 플레이)</dd></div>
+      <div class="row"><dt>이용 요금</dt><dd>무료 · 광고 포함 · 인앱 구매 있음</dd></div>
+      <div class="row"><dt>이용 연령</dt><dd>만 13세 이상</dd></div>
+      <div class="row"><dt>플랫폼</dt><dd>Android (Google Play)</dd></div>
+    </dl>
+  </section>
+
+  <section class="card" aria-labelledby="contact-title">
+    <h2 id="contact-title">문의 및 신고</h2>
+    <p>게임 이용, 결제·환불, 개인정보, 버그·오류에 관한 문의는 아래 이메일로 보내 주세요. 보내 주신 내용은 확인 후 답변드립니다.</p>
+    <div class="contact-box">
+      <div class="small">SlowStarter Studio · 아케인 서바이벌 고객 문의</div>
+      <a class="mail" href="mailto:slowstarter261218@gmail.com">slowstarter261218@gmail.com</a>
+    </div>
+  </section>
+
+  <footer>
+    <div>© 2026 SlowStarter Studio · 아케인 서바이벌</div>
+    <div>이 페이지는 Google Play 스토어 앱 등록에 사용되는 공식 정책 안내 페이지입니다.</div>
+  </footer>
+</div>
+</body>
+</html>
